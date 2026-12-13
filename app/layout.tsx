@@ -8,7 +8,8 @@ import {
 import "./globals.css";
 
 const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL?.trim() || "http://localhost:3000";
+  process.env.NEXT_PUBLIC_SITE_URL?.trim() ||
+  "https://kk-outfit-web.vercel.app";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",

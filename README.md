@@ -22,7 +22,7 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 
 ## Social sharing preview
 
-The site uses `public/logo.png` as its Open Graph and Twitter preview image. When deploying, set `NEXT_PUBLIC_SITE_URL` to the public site URL (for example, `https://yourdomain.com`) so social platforms can resolve the image URL. It defaults to `http://localhost:3000` for local development.
+The site uses `public/logo.png` as its Open Graph and Twitter preview image. `NEXT_PUBLIC_SITE_URL` sets the public base URL used by social platforms; it defaults to `https://kk-outfit-web.vercel.app`.
 
 ## Learn More
 
