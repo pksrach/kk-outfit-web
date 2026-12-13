@@ -55,6 +55,12 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     images: ["/logo.png"],
   },
+  icons: {
+    icon: {
+      url: "/logo.png",
+      type: "image/png",
+    },
+  },
 };
 
 export default function RootLayout({
